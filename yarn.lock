@@ -121,6 +121,23 @@
     "@angular-devkit/core" "7.2.2"
     rxjs "6.3.3"
 
+"@angular-redux/form@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/form/-/form-10.0.0.tgz#2bddf1bb56d6bb3a512a0c9cf4f88bd3151f3d41"
+  integrity sha512-W/Txuq3POPNa1EQND+c+OWt2vHUouGznk+hiAselheDp3lEUZg1h9Qn6VCe7+tWX5Hqt1OQMGiWdFG7JPzBsjA==
+  dependencies:
+    immutable "^4.0.0-rc.12"
+
+"@angular-redux/router@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/router/-/router-10.0.0.tgz#040d24077da83731b0a62ad10cb18fcf068559f9"
+  integrity sha512-Zb4TwB6lArRsrft0rQ8VsiEpOOxIkWEwHH0pRNlrfhRRMGL2QuvW4e+BJ7xN2LwxgeqPVHeKzdHjb2ez8oSskQ==
+
+"@angular-redux/store@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/store/-/store-10.0.0.tgz#21a829a982379b48d4e8493266693beaf09a639a"
+  integrity sha512-oLaj4XSObz1jmpA2qc9WptllEDJPaM0n6AVZLP5GAWH4ytf4nc7hjb3J79xebVm/+elN3D0kyYxO9kNIFL7HYw==
+
 "@angular/animations@7.2.1":
   version "7.2.1"
   resolved "https://registry.yarnpkg.com/@angular/animations/-/animations-7.2.1.tgz#10cdca8b68ce9a91d81b77348146d1db608fc25f"
@@ -6682,9 +6699,9 @@ locate-path@^3.0.0:
     path-exists "^3.0.0"
 
 lodash-es@^4.2.1:
-  version "4.17.11"
-  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.17.11.tgz#145ab4a7ac5c5e52a3531fb4f310255a152b4be0"
-  integrity sha512-DHb1ub+rMjjrxqlB3H56/6MXtm1lSksDp2rA2cNWjG8mlDUYFhUj3Di2Zn5IwSU87xLv8tNIQ7sSwE/YOX/D/Q==
+  version "4.18.1"
+  resolved "https://registry.yarnpkg.com/lodash-es/-/lodash-es-4.18.1.tgz#b962eeb80d9d983a900bf342961fb7418ca10b1d"
+  integrity sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==
 
 lodash._reinterpolate@~3.0.0:
   version "3.0.0"

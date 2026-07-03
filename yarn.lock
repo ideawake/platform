@@ -121,6 +121,23 @@
     "@angular-devkit/core" "7.2.2"
     rxjs "6.3.3"
 
+"@angular-redux/form@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/form/-/form-10.0.0.tgz#2bddf1bb56d6bb3a512a0c9cf4f88bd3151f3d41"
+  integrity sha512-W/Txuq3POPNa1EQND+c+OWt2vHUouGznk+hiAselheDp3lEUZg1h9Qn6VCe7+tWX5Hqt1OQMGiWdFG7JPzBsjA==
+  dependencies:
+    immutable "^4.0.0-rc.12"
+
+"@angular-redux/router@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/router/-/router-10.0.0.tgz#040d24077da83731b0a62ad10cb18fcf068559f9"
+  integrity sha512-Zb4TwB6lArRsrft0rQ8VsiEpOOxIkWEwHH0pRNlrfhRRMGL2QuvW4e+BJ7xN2LwxgeqPVHeKzdHjb2ez8oSskQ==
+
+"@angular-redux/store@10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@angular-redux/store/-/store-10.0.0.tgz#21a829a982379b48d4e8493266693beaf09a639a"
+  integrity sha512-oLaj4XSObz1jmpA2qc9WptllEDJPaM0n6AVZLP5GAWH4ytf4nc7hjb3J79xebVm/+elN3D0kyYxO9kNIFL7HYw==
+
 "@angular/animations@7.2.1":
   version "7.2.1"
   resolved "https://registry.yarnpkg.com/@angular/animations/-/animations-7.2.1.tgz#10cdca8b68ce9a91d81b77348146d1db608fc25f"
@@ -6207,18 +6224,10 @@ js-tokens@^3.0.2:
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-3.0.2.tgz#9866df395102130e38f7f996bceb65443209c25b"
   integrity sha1-mGbfOVECEw449/mWvOtlRDIJwls=
 
-js-yaml@3.x, js-yaml@^3.7.0, js-yaml@^3.9.0:
-  version "3.12.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.12.1.tgz#295c8632a18a23e054cf5c9d3cecafe678167600"
-  integrity sha512-um46hB9wNOKlwkHgiuyEVAybXBjwFUV0Z/RaHJblRd9DXltue9FTYvzCr9ErQrK9Adz5MU4gHWVaNUfdmrC8qA==
-  dependencies:
-    argparse "^1.0.7"
-    esprima "^4.0.0"
-
-js-yaml@^3.13.0:
-  version "3.13.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.13.1.tgz#aff151b30bfdfa8e49e05da22e7415e9dfa37847"
-  integrity sha512-YfbcO7jXDdyj0DGxYVSlSeQNHbD7XPWvrVWeVUujrQEoZzWJIRrCPoyk6kL6IAjAG2IolMK4T0hNUe0HOUs5Jw==
+js-yaml@3.x, js-yaml@^3.13.0, js-yaml@^3.7.0, js-yaml@^3.9.0:
+  version "3.15.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-3.15.0.tgz#586e5214eafe3e893756a41e979b50d89d3e4a67"
+  integrity sha512-ttBQIIQPDeLjpPOohtUdXuXUVoA2uIB6fEH9HyJ7234s5mBJ5wTx20njxplLZQgLaOfpmPQA7X2t5AX6tIPbog==
   dependencies:
     argparse "^1.0.7"
     esprima "^4.0.0"
